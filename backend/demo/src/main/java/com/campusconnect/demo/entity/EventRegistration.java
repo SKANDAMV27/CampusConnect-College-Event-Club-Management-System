@@ -44,4 +44,12 @@ public class EventRegistration {
 
     @Column(nullable = false)
     private String status = "CONFIRMED";
+
+    @Column(unique = true, nullable = false)
+    private String qrToken;
+
+    @Column(nullable = false)
+    private boolean attended = false;
+
+    private LocalDateTime attendedAt;
 }
